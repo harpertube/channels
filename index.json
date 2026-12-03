@@ -33,13 +33,13 @@
   },
   "@SesameStreet": {
    "name": "Sesame Street",
-   "manifest": "SesameStreet/manifest.ed1bbc52608a.json",
-   "count": 3788
+   "manifest": "SesameStreet/manifest.8889e2f686a7.json",
+   "count": 3789
   },
   "@KidsCamp": {
    "name": "KidsCamp Nursery Rhymes & Learning Videos for Kids",
-   "manifest": "KidsCamp/manifest.40cd64569d02.json",
-   "count": 828
+   "manifest": "KidsCamp/manifest.f22ffc6df881.json",
+   "count": 829
   },
   "@TobeeAndFriends": {
    "name": "Tobee & Friends",
@@ -53,8 +53,8 @@
   },
   "@BabyEinstein": {
    "name": "Baby Einstein",
-   "manifest": "BabyEinstein/manifest.cccff5f7a1ea.json",
-   "count": 702
+   "manifest": "BabyEinstein/manifest.fcda2e968d47.json",
+   "count": 703
   },
   "@MsRachel": {
    "name": "Ms Rachel - Toddler Learning Videos",
