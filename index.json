@@ -13,8 +13,8 @@
   },
   "@Numberblocks": {
    "name": "Numberblocks",
-   "manifest": "Numberblocks/manifest.5a927ac527bf.json",
-   "count": 2445
+   "manifest": "Numberblocks/manifest.936b11f394c6.json",
+   "count": 2446
   },
   "@BriReads": {
    "name": "Bri Reads",
@@ -33,13 +33,13 @@
   },
   "@SesameStreet": {
    "name": "Sesame Street",
-   "manifest": "SesameStreet/manifest.6ad3886978e7.json",
-   "count": 3792
+   "manifest": "SesameStreet/manifest.d02434b15520.json",
+   "count": 3793
   },
   "@KidsCamp": {
    "name": "KidsCamp Nursery Rhymes & Learning Videos for Kids",
-   "manifest": "KidsCamp/manifest.6ea935636ff4.json",
-   "count": 832
+   "manifest": "KidsCamp/manifest.50088fdc961e.json",
+   "count": 833
   },
   "@TobeeAndFriends": {
    "name": "Tobee & Friends",
