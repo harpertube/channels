@@ -3,8 +3,8 @@
  "channels": {
   "@SuperSimpleSongs": {
    "name": "Super Simple Songs",
-   "manifest": "SuperSimpleSongs/manifest.0ddf6b7985d6.json",
-   "count": 783
+   "manifest": "SuperSimpleSongs/manifest.b5d0e4ee4619.json",
+   "count": 784
   },
   "@KidsTV123": {
    "name": "KidsTV123",
@@ -13,8 +13,8 @@
   },
   "@Numberblocks": {
    "name": "Numberblocks",
-   "manifest": "Numberblocks/manifest.74c6aa636f3a.json",
-   "count": 2448
+   "manifest": "Numberblocks/manifest.0553ac5b53d8.json",
+   "count": 2449
   },
   "@BriReads": {
    "name": "Bri Reads",
@@ -38,8 +38,8 @@
   },
   "@KidsCamp": {
    "name": "KidsCamp Nursery Rhymes & Learning Videos for Kids",
-   "manifest": "KidsCamp/manifest.5a5e950aec0f.json",
-   "count": 835
+   "manifest": "KidsCamp/manifest.50939a293d1d.json",
+   "count": 836
   },
   "@TobeeAndFriends": {
    "name": "Tobee & Friends",
@@ -58,8 +58,8 @@
   },
   "@MsRachel": {
    "name": "Ms Rachel - Toddler Learning Videos",
-   "manifest": "MsRachel/manifest.673039cee5a3.json",
-   "count": 125
+   "manifest": "MsRachel/manifest.949ce7e089d6.json",
+   "count": 126
   }
  }
 }
