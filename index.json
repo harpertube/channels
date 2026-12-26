@@ -3,8 +3,8 @@
  "channels": {
   "@SuperSimpleSongs": {
    "name": "Super Simple Songs",
-   "manifest": "SuperSimpleSongs/manifest.b5d0e4ee4619.json",
-   "count": 784
+   "manifest": "SuperSimpleSongs/manifest.cbf273c6c890.json",
+   "count": 785
   },
   "@KidsTV123": {
    "name": "KidsTV123",
@@ -13,8 +13,8 @@
   },
   "@Numberblocks": {
    "name": "Numberblocks",
-   "manifest": "Numberblocks/manifest.db2870d793f7.json",
-   "count": 2454
+   "manifest": "Numberblocks/manifest.7c8be78bdb1f.json",
+   "count": 2455
   },
   "@BriReads": {
    "name": "Bri Reads",
@@ -38,8 +38,8 @@
   },
   "@KidsCamp": {
    "name": "KidsCamp Nursery Rhymes & Learning Videos for Kids",
-   "manifest": "KidsCamp/manifest.0336906bb491.json",
-   "count": 839
+   "manifest": "KidsCamp/manifest.f67f7b6ded3f.json",
+   "count": 840
   },
   "@TobeeAndFriends": {
    "name": "Tobee & Friends",
@@ -53,8 +53,8 @@
   },
   "@BabyEinstein": {
    "name": "Baby Einstein",
-   "manifest": "BabyEinstein/manifest.18a52a986cf1.json",
-   "count": 706
+   "manifest": "BabyEinstein/manifest.a6cc29b25a2f.json",
+   "count": 707
   },
   "@MsRachel": {
    "name": "Ms Rachel - Toddler Learning Videos",
