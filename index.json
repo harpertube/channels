@@ -33,13 +33,13 @@
   },
   "@SesameStreet": {
    "name": "Sesame Street",
-   "manifest": "SesameStreet/manifest.2a1ad7e0dc15.json",
-   "count": 3800
+   "manifest": "SesameStreet/manifest.375dd8047e51.json",
+   "count": 3801
   },
   "@KidsCamp": {
    "name": "KidsCamp Nursery Rhymes & Learning Videos for Kids",
-   "manifest": "KidsCamp/manifest.5292d3197295.json",
-   "count": 841
+   "manifest": "KidsCamp/manifest.afc5f96ef0d8.json",
+   "count": 842
   },
   "@TobeeAndFriends": {
    "name": "Tobee & Friends",
